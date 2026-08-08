@@ -1,5 +1,4 @@
 import re
-from pprint import pprint
 import streamlit as st
 from pipeline import run_research_pipeline
 from agents import build_reader_agent, build_search_agent, writer_chain, critic_chain
@@ -249,7 +248,6 @@ def run_pipeline_with_ui(topic: str) -> dict:
     """
         )]
     })
-    pprint(search_result)
     state["search_results"] = content_to_text(search_result["messages"][-1].content)
     step1.write(state["search_results"])
     step1.update(label="🔍 Step 1 — Search complete", state="complete", expanded=False)
@@ -297,9 +295,28 @@ def run_pipeline_with_ui(topic: str) -> dict:
     return state
 
 
-if run_button and topic.strip():
-    st.session_state.state = run_pipeline_with_ui(topic.strip())
-    st.rerun()
+if run_button:
+
+    if not topic.strip():
+        st.warning("Please enter a research topic.")
+
+    else:
+        try:
+            st.session_state.state = run_pipeline_with_ui(topic.strip())
+            st.rerun()
+
+        except Exception as e:
+
+            error = str(e)
+
+            if "RESOURCE_EXHAUSTED" in error or "429" in error:
+                st.error(
+                    "⚠️ Gemini API quota exceeded. Please try again later."
+                )
+            else:
+                st.error(
+                    f"⚠️ An unexpected error occurred:\n\n{error}"
+                )
 
 # ----------------------------------------------------------------------------
 # Results
