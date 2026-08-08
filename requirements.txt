@@ -1,0 +1,37 @@
+# Core LLM + LangChain ecosystem
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+
+# Tavily Search Tool
+tavily-python
+
+# Web scraping
+beautifulsoup4
+requests
+lxml
+
+# Environment variables
+python-dotenv
+
+# Async support
+aiohttp
+
+# Data handling
+pandas
+
+# Logging
+rich
+
+# Retry
+tenacity
+
+# JSON
+orjson
+
+# Typing
+pydantic
+
+# Optional HTML parsing
+html5lib
