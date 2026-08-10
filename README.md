@@ -72,14 +72,17 @@ https://researchcrew-ai.streamlit.app/
 
 ---
 
-## Screenshots
+### Pipeline
+<img width="1200" height="741" alt="Screenshot 2026-08-10 192008" src="https://github.com/user-attachments/assets/12e9d36e-3afd-489e-bc11-c8bec84e0e70" />
 
-### Home
 
 ### Generated Report
+<img width="1200" height="741" alt="Screenshot 2026-08-10 192045" src="https://github.com/user-attachments/assets/09b6b2f1-20f3-4ccf-9245-f9231afca208" />
 
 
 ### Critic Feedback
+<img width="1200" height="741" alt="Screenshot 2026-08-10 192631" src="https://github.com/user-attachments/assets/6696f174-c6d2-48a8-99f6-22c9cc87c399" />
+
 
 
 ---
@@ -96,6 +99,3 @@ https://researchcrew-ai.streamlit.app/
 
 This project is for educational and portfolio purposes.
 
-## License
-
-This project is for educational and portfolio purposes.
