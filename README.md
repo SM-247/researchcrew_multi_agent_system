@@ -20,7 +20,6 @@ A multi-agent AI research assistant built with LangChain, Google Gemini, and Str
 - Python
 - Streamlit
 - LangChain
-- LangGraph
 - Google Gemini API
 - Tavily Search API
 - BeautifulSoup4
